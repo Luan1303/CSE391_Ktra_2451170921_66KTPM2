@@ -1,0 +1,173 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f3f3f3;
+    padding:40px;
+}
+
+.task-container{
+    width:80%;
+    margin:auto;
+    border:2px solid #6d9eff;
+    padding:20px;
+    background:#f8f8f8;
+}
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.header h1{
+    font-size:50px;
+}
+
+.btn-add{
+    background:#7c4dff;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:12px;
+    cursor:pointer;
+}
+
+.task-card{
+    background:white;
+    border-radius:20px;
+    padding:20px;
+    margin-bottom:15px;
+
+    display:grid;
+    grid-template-columns: 2fr 1fr 1fr 60px 60px 60px;
+    align-items:center;
+}
+
+.label{
+    color:gray;
+    font-size:14px;
+}
+
+.high{
+    color:red;
+    font-weight:bold;
+}
+
+.low{
+    color:green;
+    font-weight:bold;
+}
+
+.medium{
+    color:orange;
+    font-weight:bold;
+}
+
+.status{
+    background:#ececec;
+    padding:8px 15px;
+    border-radius:8px;
+    font-size:13px;
+}
+
+.circle{
+    width:24px;
+    height:24px;
+    border:2px solid #ccc;
+    border-radius:50%;
+}
+
+.done{
+    border-color:#7c4dff;
+}
+
+.progress{
+    border-color:#7c4dff;
+    border-right-color:#ddd;
+}
+
+.icon{
+    font-size:22px;
+    cursor:pointer;
+}
+
+.delete{
+    color:red;
+}
+
+.form-container{
+    width:80%;
+    margin:25px auto;
+    border:2px solid #6d9eff;
+    background:white;
+    padding:20px;
+}
+
+.form-header{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:20px;
+}
+
+.form-container label{
+    display:block;
+    margin-top:15px;
+    margin-bottom:8px;
+    font-weight:bold;
+}
+
+.form-container input{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+.priority-group{
+    margin-top:10px;
+}
+
+.priority-group button{
+    padding:10px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    margin-right:10px;
+}
+
+.btn-high{
+    border:1px solid red;
+    color:red;
+    background:white;
+}
+
+.btn-medium{
+    border:1px solid orange;
+    color:orange;
+    background:white;
+}
+
+.btn-low{
+    border:none;
+    background:#19c83f;
+    color:white;
+}
+
+.btn-area{
+    text-align:right;
+    margin-top:50px;
+}
+
+.submit-btn{
+    background:#80889b;
+    color:white;
+    border:none;
+    padding:10px 25px;
+    border-radius:8px;
+    cursor:pointer;
+}
